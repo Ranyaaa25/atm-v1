@@ -1,0 +1,86 @@
+[
+  {
+    "amount": 100,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.543379"
+  },
+  {
+    "amount": 300,
+    "accountNumber": "123",
+    "type": "DEPOSIT",
+    "timestamp": "2026-02-06T17:16:13.543393"
+  },
+  {
+    "amount": 270,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.543399"
+  },
+  {
+    "amount": 100,
+    "accountNumber": "123",
+    "type": "DEPOSIT",
+    "timestamp": "2026-02-06T17:16:13.543404"
+  },
+  {
+    "amount": 70,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.543408"
+  },
+  {
+    "amount": 170,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.543411"
+  },
+  {
+    "amount": 100,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.543415"
+  },
+  {
+    "amount": 100,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.543419"
+  },
+  {
+    "amount": 100,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.543423"
+  },
+  {
+    "amount": 100,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.543426"
+  },
+  {
+    "amount": 20,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.543430"
+  },
+  {
+    "amount": 50,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.543434"
+  },
+  {
+    "amount": 100,
+    "accountNumber": "123",
+    "type": "DEPOSIT",
+    "timestamp": "2026-02-06T17:16:13.543438"
+  },
+  {
+    "amount": 100,
+    "accountNumber": "123",
+    "type": "WITHDRAW",
+    "timestamp": "2026-02-06T17:16:13.540640"
+  }
+]

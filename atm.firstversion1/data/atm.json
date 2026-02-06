@@ -1,0 +1,11 @@
+{
+  "cashInventory": {
+    "100": 4,
+    "50": 6,
+    "20": 19,
+    "10": 24
+  },
+  "operational": true,
+  "firmwareVersion": "1.0.0",
+  "receiptPaper": 0
+}
